@@ -1,0 +1,30 @@
+#cuadro1{
+    background-image: url(../img/tripleT.jpg);
+    background-size: 50px 50px;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 200px;
+    height: 200px;
+    border: 5px solid red;
+
+}
+
+#cuadro2{
+    background-image: url(../img/tripleT.jpg);
+    background-size: 50px 50px;
+    background-repeat: repeat-x;
+    background-position: bottom;
+    width: 200px;
+    height: 200px;
+    border: 5px solid blue;
+}
+
+#cuadro3{
+    background-image: url(../img/tripleT.jpg);
+    background-size: 50px 50px;
+    background-repeat: repeat-y;
+    background-position: right;
+    width: 200px;
+    height: 200px;
+    border: 5px solid green;
+}

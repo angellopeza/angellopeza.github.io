@@ -9,7 +9,7 @@
 }
 
 .p3 {
-    font-family: Arial, sans-serif;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
     font-size: 1.2em;
 }
 
@@ -23,17 +23,18 @@
     height: 200px;
     border-radius: 12px;
     padding: 10px;
+    display: inline-block;
 }
 
-.box1 {
-    background-color: palegreen;
+#box1 {
+    background-color: lightgreen;
 }
 
-.box2 {
+#box2 {
     background-color: aquamarine;
 }
 
-.box3 {
+#box3 {
     background-color: plum;
 }
 
@@ -43,11 +44,11 @@
     color: white;
 }
 
-.box1 .link1 {
+#box1 #link1 {
     background-color: red;
 }
 
-.box1 .link2 {
+.box1 #link2 {
     background-color: green;
 }
 
