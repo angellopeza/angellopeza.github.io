@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Flexible</title>
+    <style>
+        .container1{
+            display: flex;
+            border: 2px solid blue;
+            flex-direction: column;
+        }
+
+        .container2{
+            display: flex;
+            border: 2px solid blue;
+            justify-content: space-between;
+        }
+
+        .item1{
+            border: 1px solid red;
+            padding: 10px;
+            
+        }
+
+        .item2{
+            border: 1px solid red;
+            padding: 10px;
+            
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container1">
+        <div class="item1">Elemento 1</div>
+        <div class="item1">Elemento 2</div>
+        <div class="item1">Elemento 3</div>
+    </div>
+    <div class="container2">
+        <div class="item2">Elemento 1</div>
+        <div class="item2">Elemento 2</div>
+        <div class="item2">Elemento 3</div>
+    </div>
+</body>
+</html>
